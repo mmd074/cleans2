@@ -1,60 +1,60 @@
-194.0.194.237:14181#🇳🇱NL_SkyCore Technologies L.L.C-FZ
-70.34.244.250:53062#🇵🇱PL_The Constant Company
-43.130.105.166:65001#🇺🇸US_6 COLLYER QUAY
-130.162.193.183:15401#🇦🇺AU_Oracle Public Cloud
-185.82.218.224:9443#🇧🇬BG_ITLDC EU2.SOF Datacenter Network
-150.230.168.70:50479#🇺🇸US_Oracle Corporation
-195.123.211.204:81#🇱🇻LV_Green Floid LLC
-36.95.152.58:12137#🇮🇩ID_PT Telekomunikasi Indonesia
-140.238.5.75:13644#🇰🇷KR_Oracle Public Cloud
-139.162.102.152:7002#🇯🇵JP_Akamai Connected Cloud / Linode
-37.120.186.205:2087#🇩🇪DE_netcup GmbH
-150.230.214.172:16957#🇯🇵JP_Oracle Corporation
-107.173.30.154:27149#🇺🇸US_ColoCrossing
-5.61.32.232:433#🇩🇪DE_3NT Solutions LLP
-31.172.71.51:444#🇩🇪DE_www.fornex.com
+198.46.218.63:27149#🇺🇸US_RackNerd LLC
 107.175.245.68:50242#🇺🇸US_RackNerd LLC
-131.186.24.124:587#🇰🇷KR_Oracle Public Cloud
-150.230.5.34:45681#🇯🇵JP_Oracle Corporation
-91.107.166.26:8888#🇩🇪DE_Hetzner Online GmbH
-146.235.209.40:58869#🇺🇸US_Oracle Corporation
-85.193.91.193:2053#🇷🇺RU_JSC TIMEWEB
-45.139.184.183:8443#🇷🇺RU_LLC Vpsville
-23.94.43.51:443#🇺🇸US_RackNerd LLC
-37.128.205.43:8443#🇱🇻LV_SIA VEESP
-51.159.6.227:2053#🇫🇷FR_Scaleway
-147.135.10.209:443#🇺🇸US_OVH US LLC
-95.46.1.22:8443#🇷🇺RU_Stolica Telecom Ltd.
-185.66.164.51:443#🇬🇧GB_Perfecto Mobile UK LTD
-143.42.66.91:443#🇸🇬SG_M1 Ltd
-147.45.76.69:443#🇫🇮FI_AEZA GROUP LLC
-94.241.174.229:443#🇳🇱NL_Timeweb
-176.10.125.114:443#🇨🇭CH_Datasource AG
-79.137.197.212:8443#🇳🇱NL_AEZA GROUP LLC
-217.144.188.147:2053#🇫🇮FI_AEZA GROUP LLC
-43.156.181.203:443#🇸🇬SG_16 COLLYER QUAY
-2.56.204.183:443#🇦🇲AM_Proitlab LLC
-45.82.80.96:443#🇸🇪SE_Internetport Sweden AB
-37.48.90.120:443#🇳🇱NL_LeaseWeb Netherlands B.V.
-45.95.203.214:8443#🇷🇺RU_FIRST SERVER
-85.193.91.193:8443#🇷🇺RU_JSC TIMEWEB
-91.107.166.111:2053#🇩🇪DE_Hetzner Online GmbH
-185.94.164.160:443#🇳🇱NL_FIRST SERVER LIMITED
-66.151.33.252:443#🇳🇱NL_HOSTKEY B.V.
-5.34.176.119:81#🇸🇬SG_Green Floid LLC
-147.45.147.212:8443#🇷🇺RU_JSC TIMEWEB
-45.133.118.153:443#🇳🇱NL_Hizakura B.V.
-159.65.162.90:4431#🇺🇸US_DigitalOcean
-195.123.241.122:50008#🇺🇸US_Total server solutions LLC
-179.43.144.10:8000#🇨🇭CH_PRIVATE LAYER INC
-95.140.157.183:8443#🇩🇪DE_lease for Timeweb
-152.70.89.135:587#🇰🇷KR_Oracle Corporation
+192.9.190.80:23862#🇦🇺AU_Oracle Corporation
+195.123.211.204:81#🇱🇻LV_Green Floid LLC
+138.2.18.82:8880#🇯🇵JP_Oracle Corporation
+217.12.206.160:81#🇵🇱PL_GREEN FLOID LLC
+79.124.7.236:444#🇧🇬BG_DA International Group Ltd. - AlphaVPS
+152.67.211.114:58337#🇰🇷KR_Oracle Public Cloud
+130.162.193.183:15401#🇦🇺AU_Oracle Public Cloud
+132.145.84.148:39567#🇰🇷KR_Oracle Public Cloud
+194.39.204.118:65535#🇩🇪DE_Webhosting24 GmbH
+140.238.5.75:13644#🇰🇷KR_Oracle Public Cloud
+144.22.204.102:50317#🇧🇷BR_Oracle Corporation
+34.168.95.100:12388#🇺🇸US_Google LLC
+23.94.213.132:27149#🇺🇸US_HostPapa
+221.125.10.8:57537#🇭🇰HK_HGC Global Communications Limited
 91.107.166.111:8888#🇩🇪DE_Hetzner Online GmbH
-34.175.202.195:443#🇪🇸ES_Google LLC
+95.217.186.94:9443#🇫🇮FI_Hetzner Online GmbH
+43.130.105.166:65002#🇺🇸US_6 COLLYER QUAY
+167.234.216.84:65501#🇺🇸US_Oracle Corporation
+82.97.249.34:2053#🇷🇺RU_Timeweb
+103.102.228.113:443#🇳🇱NL_Individual Entrepreneur Anton Levin
+93.113.171.95:443#🇳🇱NL_Baxet Group Inc.
+91.245.225.79:2053#🇨🇭CH_GLB Bulut Teknolojisi Limited Sirketi
+37.120.186.205:2083#🇩🇪DE_netcup GmbH
+37.1.195.124:443#🇩🇪DE_3NT Solutions LLP
+147.45.72.32:8443#🇫🇮FI_AEZA GROUP LLC
+129.159.84.71:443#🇺🇸US_Oracle Corporation
 77.221.143.39:443#🇩🇪DE_AEZA GROUP LLC
-37.252.6.119:443#🇵🇱PL_3NT Solutions LLP
-194.53.54.84:8443#🇫🇮FI_PSERVERS Enterprise Network
-185.114.72.31:2053#🇪🇸ES_FIRST SERVER
+146.235.59.153:8443#🇧🇷BR_Oracle Corporation
+145.239.88.255:2053#🇵🇱PL_OVH VPS WAW
+158.180.49.11:2053#🇩🇪DE_oracle
+213.183.51.71:443#🇳🇱NL_Melbicom infrastructure
+168.138.46.67:443#🇯🇵JP_Oracle Public Cloud
+195.133.39.185:443#🇳🇱NL_Individual Entrepreneur Anton Levin
+95.171.21.193:443#🇷🇺RU_Universum bit Ltd.
+149.28.21.106:443#🇯🇵JP_Vultr Holdings
+79.137.248.111:443#🇫🇮FI_AEZA GROUP LLC
+217.144.188.147:8443#🇫🇮FI_AEZA GROUP LLC
+95.46.1.22:2053#🇷🇺RU_Stolica Telecom Ltd.
+93.113.171.31:443#🇳🇱NL_Baxet Group Inc.
+79.142.51.162:65000#🇰🇿KZ_SMARTNET TOO
+66.151.42.239:443#🇳🇱NL_undefined
+37.120.186.205:2087#🇩🇪DE_netcup GmbH
+77.232.143.39:2053#🇫🇮FI_AEZA GROUP LLC
+129.153.127.204:20756#🇺🇸US_Oracle Corporation
+109.169.76.23:443#🇬🇧GB_Iomart Managed Services Limited
+45.77.25.6:48828#🇯🇵JP_Vultr Holdings
+58.176.95.46:443#🇭🇰HK_Hong Kong Broadband Network Ltd
+89.110.115.110:8443#🇳🇱NL_SERVERS TECH FZCO
+45.139.184.183:2053#🇷🇺RU_LLC Vpsville
+146.235.59.153:2053#🇧🇷BR_Oracle Corporation
+45.154.35.160:443#🇳🇱NL_SkyCore Technologies L.L.C-FZ
+49.12.243.75:8443#🇩🇪DE_Hetzner Online GmbH
+152.228.191.232:443#🇫🇷FR_SEVIN Jacques
+185.174.137.106:8443#🇪🇸ES_FIRST SERVER
 147.45.170.176:2053#🇳🇱NL_Timeweb
-144.24.195.115:23010#🇫🇷FR_Oracle Corp UK Ltd
-125.7.24.251:443#🇦🇺AU_Macquarie Telecom
+91.149.223.242:443#🇩🇪DE_Baxet Group Inc.
+64.110.104.30:443#🇯🇵JP_Oracle Corporation
+195.135.252.148:2053#🇱🇻LV_SIA VEESP
