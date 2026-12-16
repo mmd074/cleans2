@@ -1,60 +1,60 @@
-150.230.33.247:19131#🇺🇸US_Oracle Corporation
-95.217.186.94:9443#🇫🇮FI_Hetzner Online GmbH
-194.39.204.118:65535#🇩🇪DE_Webhosting24 GmbH
+144.24.195.115:23010#🇫🇷FR_Oracle Corp UK Ltd
+201.149.15.14:21585#🇲🇽MX_Megacable Comunicaciones de Mexico
 47.253.87.21:52315#🇺🇸US_Alibaba Cloud - US
-37.120.186.205:2087#🇩🇪DE_netcup GmbH
-159.65.162.90:4431#🇺🇸US_DigitalOcean
-144.24.87.69:50001#🇰🇷KR_Oracle Corporation
-185.219.134.25:31564#🇹🇷TR_hostigger_datacenter_TR
-45.77.25.6:48828#🇯🇵JP_Vultr Holdings
-5.34.176.119:81#🇸🇬SG_Green Floid LLC
-138.2.49.197:587#🇯🇵JP_Oracle Corporation
+129.159.37.19:30488#🇺🇸US_Oracle Corporation
+152.70.76.104:46000#🇮🇳IN_Oracle Corporation
+192.9.190.80:23862#🇦🇺AU_Oracle Corporation
+70.34.244.250:12531#🇵🇱PL_The Constant Company
+91.107.166.26:8888#🇩🇪DE_Hetzner Online GmbH
+45.151.132.228:19034#🇺🇸US_Spartan Host Ltd
+130.162.193.183:15401#🇦🇺AU_Oracle Public Cloud
+167.234.216.84:65501#🇺🇸US_Oracle Corporation
+87.120.237.36:81#🇮🇹IT_G-Core Labs S.A.
 43.130.105.166:65002#🇺🇸US_6 COLLYER QUAY
-47.74.254.191:8900#🇸🇬SG_Alibaba Cloud - SG
-70.34.244.250:53062#🇵🇱PL_The Constant Company
+141.148.153.223:36818#🇺🇸US_Oracle Corporation
 131.186.24.124:587#🇰🇷KR_Oracle Public Cloud
-150.230.27.23:16504#🇨🇦CA_Oracle Corporation
-192.9.228.70:14123#🇺🇸US_Oracle Corporation
-144.22.204.102:50317#🇧🇷BR_Oracle Corporation
-107.173.250.62:444#🇺🇸US_RackNerd LLC
-150.230.168.70:50479#🇺🇸US_Oracle Corporation
-146.59.19.208:2053#🇵🇱PL_OVH Sp. z o. o.
-51.38.44.17:443#🇫🇷FR_OVH SAS
-77.221.157.32:443#🇩🇪DE_AEZA GROUP LLC
-145.239.85.117:2053#🇵🇱PL_OVH VPS WAW
+150.230.214.172:16957#🇯🇵JP_Oracle Corporation
+217.142.230.253:587#🇯🇵JP_Oracle Corporation
+138.2.18.82:8880#🇯🇵JP_Oracle Corporation
+129.152.2.127:1488#🇮🇹IT_Oracle Corporation
+158.101.39.0:42979#🇺🇸US_Oracle Public Cloud
+18.197.218.69:443#🇩🇪DE_A100 ROW GmbH
+193.178.172.225:2053#🇳🇱NL_SERVERS TECH FZCO
+147.45.196.240:8443#🇩🇪DE_nuxtcloud
 193.24.209.103:8443#🇩🇪DE_Layer7 Networks GmbH
-151.115.61.151:2053#🇵🇱PL_Warsaw
-185.243.112.197:443#🇳🇱NL_CrownCloud
-66.151.42.239:443#🇳🇱NL_undefined
-5.181.158.96:443#🇲🇩MD_MivoCloud
-95.140.157.183:2053#🇩🇪DE_lease for Timeweb
+91.245.225.79:8443#🇨🇭CH_GLB Bulut Teknolojisi Limited Sirketi
+37.187.98.185:443#🇫🇷FR_OVH SAS
 81.200.158.206:8443#🇷🇺RU_JSC TIMEWEB
-89.19.211.109:8443#🇩🇪DE_Timeweb
-91.245.225.69:443#🇨🇭CH_GLB Bulut Teknolojisi Limited Sirketi
-51.159.6.227:2053#🇫🇷FR_Scaleway
-80.211.249.240:8443#🇵🇱PL_Aruba S.p.A. - Cloud Services PL1
-125.7.24.251:443#🇦🇺AU_Macquarie Telecom
-185.112.82.28:443#🇫🇮FI_Creanova
-103.102.228.113:443#🇳🇱NL_Individual Entrepreneur Anton Levin
-92.51.36.219:2053#🇩🇪DE_Timeweb
-5.180.182.128:443#🇳🇱NL_O.M.C. COMPUTERS & COMMUNICATIONS LTD
-185.66.164.51:443#🇬🇧GB_Perfecto Mobile UK LTD
-85.193.91.193:2053#🇷🇺RU_JSC TIMEWEB
-212.34.153.65:443#🇳🇱NL_Amsterdam
-185.195.69.200:8443#🇨🇭CH_Datasource AG
-89.110.120.140:2053#🇳🇱NL_Amsterdam
-94.241.174.229:443#🇳🇱NL_Timeweb
-34.168.95.100:12388#🇺🇸US_Google LLC
-89.22.228.114:8443#🇩🇪DE_AEZA GROUP LLC
-81.22.132.136:443#🇳🇱NL_Internet Utilities Europe and Asia Limited
-91.197.3.157:443#🇱🇻LV_SIA VEESP
-139.162.145.35:2053#🇩🇪DE_139.162.0.0/16
-185.211.170.101:8443#🇷🇺RU_JSC TIMEWEB
-89.110.66.154:443#🇳🇱NL_Amsterdam
-95.46.1.22:8443#🇷🇺RU_Stolica Telecom Ltd.
-129.151.198.3:8443#🇸🇪SE_Oracle Corporation
-89.208.97.224:8443#🇫🇷FR_AEZA GROUP LLC
-2.56.221.72:81#🇪🇸ES_G-Core Labs Customer assignment
-5.196.27.246:8443#🇫🇷FR_OVH SAS
-95.217.186.94:2053#🇫🇮FI_Hetzner Online GmbH
-95.171.21.193:443#🇷🇺RU_Universum bit Ltd.
+77.221.136.148:443#🇩🇪DE_AEZA GROUP LLC
+88.218.248.195:443#🇳🇱NL_GLB Bulut Teknolojisi Limited Sirketi
+72.13.122.137:443#🇺🇸US_Total Uptime Technologies LLC
+172.98.207.58:443#🇨🇦CA_CENTRILOGICCANADA
+91.245.225.79:2053#🇨🇭CH_GLB Bulut Teknolojisi Limited Sirketi
+185.82.218.224:8443#🇧🇬BG_ITLDC EU2.SOF Datacenter Network
+92.51.36.219:8443#🇩🇪DE_Timeweb
+95.140.157.183:2053#🇩🇪DE_lease for Timeweb
+23.94.43.51:443#🇺🇸US_RackNerd LLC
+217.110.20.141:443#🇩🇪DE_Colt DC
+45.144.49.146:443#🇵🇱PL_Newserverlife LLC
+147.45.147.212:2053#🇷🇺RU_JSC TIMEWEB
+213.183.61.100:8443#🇳🇱NL_Melbicom infrastructure
+192.9.250.241:443#🇺🇸US_Oracle Corporation
+185.252.144.185:8443#🇫🇮FI_FIRST SERVER
+216.10.243.159:443#🇮🇳IN_P.D.R Solutions FZC
+107.173.30.154:27149#🇺🇸US_ColoCrossing
+2.59.183.210:443#🇳🇱NL_SERVA ONE LTD
+5.34.176.119:81#🇸🇬SG_Green Floid LLC
+198.46.218.63:27149#🇺🇸US_RackNerd LLC
+91.107.166.111:8888#🇩🇪DE_Hetzner Online GmbH
+116.203.58.165:443#🇩🇪DE_Hetzner Online GmbH
+79.137.248.111:443#🇫🇮FI_AEZA GROUP LLC
+23.95.113.61:443#🇺🇸US_RackNerd LLC
+185.174.137.106:8443#🇪🇸ES_FIRST SERVER
+138.2.48.109:26412#🇯🇵JP_Oracle Corporation
+135.181.250.100:8443#🇫🇮FI_Hetzner Online GmbH
+37.1.195.124:443#🇩🇪DE_3NT Solutions LLP
+138.2.74.219:28616#🇸🇬SG_Cloudflare London
+49.12.243.75:8443#🇩🇪DE_Hetzner Online GmbH
+195.123.211.204:81#🇱🇻LV_Green Floid LLC
+77.91.69.141:8443#🇮🇱IL_Webhost LLC
+95.216.148.189:8443#🇫🇮FI_Hetzner Online GmbH
