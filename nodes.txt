@@ -1,60 +1,60 @@
-45.151.132.228:19034#🇺🇸US_Spartan Host Ltd
-131.186.24.124:587#🇰🇷KR_Oracle Public Cloud
-220.84.186.17:12568#🇰🇷KR_Korea Telecom
-132.145.84.148:39567#🇰🇷KR_Oracle Public Cloud
-43.130.105.166:65002#🇺🇸US_6 COLLYER QUAY
-185.82.218.224:9443#🇧🇬BG_ITLDC EU2.SOF Datacenter Network
-146.235.209.40:58869#🇺🇸US_Oracle Corporation
-150.230.33.247:19131#🇺🇸US_Oracle Corporation
-195.123.219.254:1445#🇳🇱NL_Green Floid LLC
-2.56.221.72:81#🇪🇸ES_G-Core Labs Customer assignment
-141.148.153.223:36818#🇺🇸US_Oracle Corporation
-144.24.195.115:23010#🇫🇷FR_Oracle Corp UK Ltd
-45.77.25.6:48828#🇯🇵JP_Vultr Holdings
-104.168.167.197:27213#🇺🇸US_HostPapa
-45.77.25.6:27854#🇯🇵JP_Vultr Holdings
-144.22.204.102:50317#🇧🇷BR_Oracle Corporation
+139.162.102.152:7002#🇯🇵JP_Akamai Connected Cloud / Linode
 198.46.218.63:27149#🇺🇸US_RackNerd LLC
-150.230.168.70:50479#🇺🇸US_Oracle Corporation
-150.230.27.23:16504#🇨🇦CA_Oracle Corporation
-138.2.32.76:15821#🇯🇵JP_Oracle Corporation
-95.46.1.22:8443#🇷🇺RU_Stolica Telecom Ltd.
-23.94.43.51:443#🇺🇸US_RackNerd LLC
-164.52.2.100:443#🇸🇬SG_UCUL-SG
-151.115.61.151:2053#🇵🇱PL_Warsaw
-185.211.170.101:8443#🇷🇺RU_JSC TIMEWEB
-135.181.250.100:8443#🇫🇮FI_Hetzner Online GmbH
-146.235.59.153:2053#🇧🇷BR_Oracle Corporation
-158.180.49.11:2053#🇩🇪DE_oracle
-45.76.198.248:443#🇯🇵JP_Vultr Holdings
-185.188.181.14:443#🇫🇮FI_PSERVERS Enterprise Network
-164.52.2.99:443#🇸🇬SG_UCUL-SG
-103.13.208.242:443#🇬🇧GB_O.M.C. COMPUTERS & COMMUNICATIONS LTD
+221.125.10.8:57537#🇭🇰HK_HGC Global Communications Limited
+179.43.144.10:8000#🇨🇭CH_PRIVATE LAYER INC
+192.9.228.70:14123#🇺🇸US_Oracle Corporation
+47.74.254.191:8900#🇸🇬SG_Alibaba Cloud - SG
+5.34.176.119:81#🇸🇬SG_Green Floid LLC
+195.123.211.204:81#🇱🇻LV_Green Floid LLC
+144.24.87.69:50001#🇰🇷KR_Oracle Corporation
+138.2.59.96:10129#🇯🇵JP_Oracle Corporation
+159.65.94.176:8080#🇬🇧GB_DigitalOcean
+23.95.61.179:15160#🇺🇸US_RackNerd LLC
+87.120.237.36:81#🇮🇹IT_G-Core Labs S.A.
+129.153.127.204:20756#🇺🇸US_Oracle Corporation
+195.123.219.254:1445#🇳🇱NL_Green Floid LLC
+192.9.190.80:23862#🇦🇺AU_Oracle Corporation
+138.2.18.82:8880#🇯🇵JP_Oracle Corporation
+138.2.48.109:26412#🇯🇵JP_Oracle Corporation
+45.77.25.6:48828#🇯🇵JP_Vultr Holdings
+23.94.213.132:27149#🇺🇸US_HostPapa
+103.45.245.208:8443#🇪🇸ES_O.M.C. COMPUTERS & COMMUNICATIONS LTD
+95.216.206.37:443#🇫🇮FI_Hetzner Online GmbH
+2.56.204.183:443#🇦🇲AM_Proitlab LLC
+185.103.255.142:443#🇳🇱NL_FIRST SERVER
+51.159.6.227:8443#🇫🇷FR_Scaleway
+91.245.225.79:2053#🇨🇭CH_GLB Bulut Teknolojisi Limited Sirketi
+212.34.153.65:443#🇳🇱NL_Amsterdam
+193.109.69.78:8443#🇳🇱NL_HOSTKEY B.V.
+37.128.205.43:8443#🇱🇻LV_SIA VEESP
+146.59.19.208:2053#🇵🇱PL_OVH Sp. z o. o.
 77.91.69.141:8443#🇮🇱IL_Webhost LLC
-212.237.219.99:443#🇫🇮FI_HOSTKEY B.V.
-77.221.143.81:2053#🇫🇮FI_AEZA GROUP LLC
-185.114.72.31:8443#🇪🇸ES_FIRST SERVER
-94.142.137.72:443#🇳🇱NL_FIRST SERVER
-185.47.172.172:8443#🇮🇹IT_O.M.C. COMPUTERS & COMMUNICATIONS LTD
-185.243.112.197:443#🇳🇱NL_CrownCloud
-2.59.183.140:443#🇳🇱NL_SERVA ONE LTD
-104.234.50.53:443#🇺🇸US_Private Customer
-145.239.88.255:2053#🇵🇱PL_OVH VPS WAW
-18.184.27.249:443#🇩🇪DE_A100 ROW GmbH
-51.195.119.195:2053#🇩🇪DE_OVH GmbH
-194.53.54.84:2053#🇫🇮FI_PSERVERS Enterprise Network
-45.82.80.96:443#🇸🇪SE_Internetport Sweden AB
-194.58.33.218:443#🇩🇪DE_nuxtcloud
-95.140.157.183:8443#🇩🇪DE_lease for Timeweb
-140.238.5.75:13644#🇰🇷KR_Oracle Public Cloud
-146.235.59.153:8443#🇧🇷BR_Oracle Corporation
-80.85.246.195:2053#🇳🇱NL_Amsterdam
-129.151.198.3:8443#🇸🇪SE_Oracle Corporation
-193.160.96.234:443#🇳🇱NL_FiberXpress BV
-147.45.76.69:443#🇫🇮FI_AEZA GROUP LLC
-85.192.60.129:443#🇳🇱NL_AEZA GROUP LLC
-158.179.206.143:443#🇸🇪SE_oracle
-107.175.245.68:50242#🇺🇸US_RackNerd LLC
-87.251.87.36:443#🇩🇪DE_nuxtcloud
-158.101.39.0:42979#🇺🇸US_Oracle Public Cloud
+195.133.39.185:443#🇳🇱NL_Individual Entrepreneur Anton Levin
+85.193.91.193:8443#🇷🇺RU_JSC TIMEWEB
+5.196.27.246:8443#🇫🇷FR_OVH SAS
+45.86.229.28:443#🇪🇸ES_BlueVPS OU
+38.180.100.80:443#🇷🇸RS_3NT SOLUTIONS LLP
+46.17.102.93:443#🇳🇱NL_HOSTKEY B.V.
+89.168.68.57:2053#🇩🇪DE_Oracle Svenska AB
+77.221.157.32:443#🇩🇪DE_AEZA GROUP LLC
+37.48.90.120:443#🇳🇱NL_LeaseWeb Netherlands B.V.
+116.203.58.165:443#🇩🇪DE_Hetzner Online GmbH
+150.230.168.70:50479#🇺🇸US_Oracle Corporation
+130.162.193.183:15401#🇦🇺AU_Oracle Public Cloud
+70.34.244.250:27000#🇵🇱PL_The Constant Company
+91.107.166.26:8888#🇩🇪DE_Hetzner Online GmbH
+201.149.15.14:21585#🇲🇽MX_Megacable Comunicaciones de Mexico
+23.94.43.51:443#🇺🇸US_RackNerd LLC
+45.85.93.49:443#🇨🇭CH_Internet Utilities Europe and Asia Limited
+89.110.89.229:8443#🇷🇺RU_Hosting technology LTD
 95.216.148.189:2053#🇫🇮FI_Hetzner Online GmbH
+70.34.244.250:12531#🇵🇱PL_The Constant Company
+212.227.90.142:443#🇪🇸ES_IONOS SE
+129.151.198.3:2053#🇸🇪SE_Oracle Corporation
+144.24.195.115:23010#🇫🇷FR_Oracle Corp UK Ltd
+37.252.6.119:443#🇵🇱PL_3NT Solutions LLP
+220.84.186.17:12568#🇰🇷KR_Korea Telecom
+185.66.165.51:443#🇩🇪DE_Perfecto Mobile UK Ltd (/24 used in Germany)
+77.221.143.81:2053#🇫🇮FI_AEZA GROUP LLC
+36.95.152.58:12137#🇮🇩ID_PT Telekomunikasi Indonesia
+147.135.10.209:443#🇺🇸US_OVH US LLC
